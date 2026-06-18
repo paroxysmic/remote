@@ -1,0 +1,14 @@
+# KiCad backups
+*-bak
+*.kicad_prl
+*.kicad_pro-bak
+
+# Autosaves
+*_autosave-*
+
+# Plot outputs
+gerbers/
+drill/
+
+# OS junk
+.DS_Store
